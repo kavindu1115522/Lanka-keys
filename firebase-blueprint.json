@@ -1,0 +1,59 @@
+{
+  "entities": {
+    "SavedSnippet": {
+      "title": "SavedSnippet",
+      "description": "A user-owned Sinhala or English phrase, template, or AI-generated draft synced for quick copying to the keyboard.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the snippet owner."
+        },
+        "title": {
+          "type": "string",
+          "description": "Short label for the saved phrase (1 to 80 characters)."
+        },
+        "content": {
+          "type": "string",
+          "description": "Sinhala, Singlish, or English phrase text (1 to 1000 characters)."
+        },
+        "category": {
+          "type": "string",
+          "description": "Snippet category tag.",
+          "enum": ["GENERAL", "GREETING", "AI_DRAFT", "WORK"]
+        },
+        "pinned": {
+          "type": "boolean",
+          "description": "Whether the snippet is pinned to the top."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation and updates."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "content",
+        "category",
+        "pinned",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/snippets/{snippetId}": {
+      "schema": {
+        "$ref": "#/entities/SavedSnippet"
+      },
+      "description": "User-scoped collection of saved Sinhala/English keyboard phrases and Gemini AI drafts."
+    }
+  }
+}

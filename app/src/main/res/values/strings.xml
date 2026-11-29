@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LankaKeys</string>
+    <string name="ime_service_name">LankaKeys Keyboard</string>
+    <string name="ime_subtype_en_us">English (US)</string>
+    <string name="ime_subtype_si_lk">සිංහල (Sinhala)</string>
+    <string name="key_space_en">SPACE</string>
+    <string name="key_space_si">හිස්තැන</string>
+    <string name="key_lang_to_si">සිං</string>
+    <string name="key_lang_to_en">EN</string>
+    <string name="cd_delete_key">Delete character</string>
+    <string name="cd_shift_key">Shift or secondary letters</string>
+    <string name="cd_enter_key">Enter or submit</string>
+    <string name="cd_space_key">Space bar</string>
+    <string name="cd_language_switch">Switch keyboard language</string>
+    <string name="cd_symbols_key">Switch to symbols and numbers</string>
+    <string name="cd_letters_key">Switch back to letters</string>
+</resources>

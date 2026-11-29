@@ -1,0 +1,6 @@
+{
+  "name": "LankaKeys",
+  "description": "Black-themed bilingual English and Sinhala Android keyboard with InputMethodService, orange language switch, and smart Sinhala vowel-sign composition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
